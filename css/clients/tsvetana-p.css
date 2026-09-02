@@ -208,6 +208,10 @@ a,
 	text-decoration: none;
 }
 
+.credit-footer a {
+	color: var(--co-text) !important;
+}
+
 /* Links content/footer met en zonder lijntje - Kleurt in primary bij hover */
 .content-wrapper a:hover,
 .description a:hover,
@@ -223,7 +227,7 @@ a,
 	bottom: -3px;
 	width: 100% !important;
 	height: 1px;
-	background-color: currentColor;
+	background-color: var(--co-text);
 	content: "";
 	transition: width 0.3s ease;
 }
